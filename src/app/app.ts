@@ -8,5 +8,18 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('pipes');
+  name: string = '';
+  date: string = '';
+  amount: number = 0;
+
+  show: boolean = false;
+
+  saveName(val: string) {
+    this.name = val;
+  }
+
+  showResult() {
+    this.show = true;
+    console.log(this.show);
+  }
 }
